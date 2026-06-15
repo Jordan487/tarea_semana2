@@ -6,7 +6,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Desarrollo Web</title>
+<title>Sistema de Gestión Académica</title>
 
 <style>
 
@@ -14,60 +14,42 @@
 margin:0;
 padding:0;
 box-sizing:border-box;
-font-family:Arial, sans-serif;
+font-family:Arial,sans-serif;
 }
 
 body{
-background:#eef4fb;
+background:#eef3f8;
 }
 
 header{
-
-background:linear-gradient(to right,#1f5f99,#2f89c5);
-
-padding:60px;
-
+background:linear-gradient(to right,#1d5f96,#36a2e5);
+padding:70px;
 text-align:center;
-
 color:white;
-
 }
 
 header h1{
-
-font-size:60px;
-
-margin-bottom:25px;
-
+font-size:55px;
 }
 
 header h2{
-
+margin-top:20px;
 color:black;
-
-font-size:22px;
-
-margin-bottom:30px;
-
-font-weight:bold;
-
 }
 
 header h3{
-
-font-size:18px;
-
+margin-top:20px;
 }
 
 nav{
 
 background:white;
 
-padding:25px;
+padding:20px;
 
 text-align:center;
 
-box-shadow:0 3px 10px rgba(0,0,0,0.1);
+box-shadow:0 2px 10px rgba(0,0,0,.1);
 
 }
 
@@ -77,15 +59,15 @@ text-decoration:none;
 
 margin:20px;
 
-color:#1f5f99;
+font-size:22px;
 
-font-size:18px;
+color:#1d5f96;
 
 font-weight:bold;
 
 }
 
-.container{
+main{
 
 width:85%;
 
@@ -93,81 +75,75 @@ margin:auto;
 
 }
 
-.card{
+section,
+article,
+aside{
 
 background:white;
 
-padding:30px;
+padding:35px;
 
-margin-top:25px;
+margin-top:30px;
 
 border-radius:15px;
 
-box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}
+
+h2{
+
+color:#1d5f96;
+
+margin-bottom:20px;
 
 }
 
-.card:hover{
+p{
 
-transform:translateY(-5px);
+font-size:20px;
 
-transition:0.3s;
-
-}
-
-.card h2{
-
-color:#1f5f99;
-
-margin-bottom:15px;
+line-height:1.8;
 
 }
 
 ul{
 
-padding-left:20px;
+margin-left:30px;
+
+font-size:20px;
+
+line-height:2;
 
 }
 
-.tecnologias{
+img{
 
-display:flex;
+width:100%;
 
-gap:20px;
-
-justify-content:center;
-
-flex-wrap:wrap;
-
-margin-top:20px;
+border-radius:12px;
 
 }
 
-.item{
+video{
 
-background:#dceeff;
+width:100%;
 
-padding:25px;
+border-radius:12px;
 
-width:220px;
-
-border-radius:10px;
-
-text-align:center;
+margin-top:15px;
 
 }
 
 footer{
 
-background:#1f5f99;
+margin-top:40px;
+
+background:#1d5f96;
 
 color:white;
 
 text-align:center;
 
-padding:20px;
-
-margin-top:40px;
+padding:25px;
 
 }
 
@@ -179,7 +155,9 @@ margin-top:40px;
 
 <header>
 
-<h1>Sistema de Gestión Académica</h1>
+<h1>
+Sistema de Gestión Académica
+</h1>
 
 <h2>
 Proyecto creado para organizar procesos académicos mediante una página web
@@ -194,106 +172,148 @@ Desarrollado por: JORDAN ARRIAGA
 
 <nav>
 
-<a href="#">Inicio</a>
+<a href="#inicio">Inicio</a>
 
-<a href="#">Proyecto</a>
+<a href="#quienes">Quiénes Somos</a>
 
-<a href="#">Objetivos</a>
+<a href="#servicios">Servicios</a>
 
-<a href="#">Contacto</a>
+<a href="#contacto">Contacto</a>
 
 </nav>
 
 
-<div class="container">
+<main>
 
-<div class="card">
+<section id="inicio">
 
-<h2>Descripción del Proyecto</h2>
+<h2>Inicio</h2>
 
 <p>
-Esta página fue desarrollada como práctica para la asignatura Desarrollo de Aplicaciones Web utilizando HTML y CSS.
-El objetivo principal es presentar una estructura organizada, clara y visualmente agradable.
+
+Este sitio web fue desarrollado como práctica académica utilizando HTML5 para construir una página organizada, moderna y funcional.
+
 </p>
 
-</div>
+</section>
 
 
 
-<div class="card">
+<section id="quienes">
 
-<h2>Objetivos</h2>
+<h2>Quiénes Somos</h2>
+
+<p>
+
+Somos un proyecto enfocado en el desarrollo de herramientas tecnológicas orientadas a mejorar la gestión académica mediante soluciones digitales. Este trabajo demuestra la aplicación práctica de HTML5 y el diseño de páginas web utilizando estructuras semánticas modernas.
+
+</p>
+
+</section>
+
+
+
+<section id="servicios">
+
+<h2>Servicios o Productos</h2>
 
 <ul>
 
-<li>Comprender la estructura básica de HTML.</li>
+<li>Registro académico</li>
 
-<li>Diseñar páginas web organizadas.</li>
+<li>Consulta estudiantil</li>
 
-<li>Aplicar estilos mediante CSS.</li>
+<li>Administración educativa</li>
 
-<li>Publicar proyectos usando GitHub.</li>
+<li>Seguimiento académico</li>
+
+<li>Organización institucional</li>
 
 </ul>
 
-</div>
+</section>
 
 
 
-<div class="card">
+<article>
 
-<h2>Tecnologías Utilizadas</h2>
+<h2>Imagen del Proyecto</h2>
 
-<div class="tecnologias">
+<img
+src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
 
-<div class="item">
-
-<h3>HTML5</h3>
-
-<p>Creación de la estructura del sitio.</p>
-
-</div>
-
-
-<div class="item">
-
-<h3>CSS3</h3>
-
-<p>Diseño visual y estilos.</p>
-
-</div>
-
-
-<div class="item">
-
-<h3>GitHub</h3>
-
-<p>Control y publicación del proyecto.</p>
-
-</div>
-
-</div>
-
-</div>
+</article>
 
 
 
-<div class="card">
+<section>
 
-<h2>Conclusión</h2>
+<h2>
+
+Video Relacionado con HTML5
+
+</h2>
+
+<video controls>
+
+<source
+src="video_html.mp4.mp4"
+type="video/mp4">
+
+Tu navegador no soporta este video.
+
+</video>
 
 <p>
-El desarrollo web permite crear soluciones digitales organizadas y funcionales que facilitan la interacción del usuario.
+
+Este video educativo fue incorporado utilizando la etiqueta <strong>video</strong> de HTML5 para complementar el contenido multimedia del sitio web.
+
 </p>
 
-</div>
+</section>
 
-</div>
+
+
+<section id="contacto">
+
+<h2>Contacto</h2>
+
+<p>Correo: jordan@gmail.com</p>
+
+<p>Ubicación: Ecuador</p>
+
+<p>Redes Sociales: Facebook | Instagram</p>
+
+</section>
+
+
+
+<aside>
+
+<h2>Información adicional</h2>
+
+<p>
+
+Horario:
+Lunes a Viernes
+
+08:00 a 17:00
+
+<br><br>
+
+Proyecto desarrollado con HTML5 para fines académicos.
+
+</p>
+
+</aside>
+
+</main>
 
 
 <footer>
 
-Universidad Estatal Amazónica | Desarrollo de Aplicaciones Web
+Universidad Estatal Amazónica |
+Desarrollo de Aplicaciones Web
 
 </footer>
 
